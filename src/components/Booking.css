@@ -87,6 +87,14 @@
   text-transform: none;
 }
 
+.booking__sent {
+  margin: 0;
+  color: var(--accent-soft);
+  font-family: var(--font-body);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
 .booking__submit {
   margin-top: 0.35rem;
   border: 0;

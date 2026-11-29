@@ -19,4 +19,4 @@ npm run preview
 ## Contact
 
 - Phone: (732) 998-3988
-- Email: jaydenchen0416@gmail.com
+- Instagram: jayden.flics_

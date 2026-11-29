@@ -1,5 +1,8 @@
 import './Footer.css'
 
+const INSTAGRAM = 'jayden.flics_'
+const INSTAGRAM_URL = 'https://instagram.com/jayden.flics_'
+
 export function Footer() {
   return (
     <footer className="footer">
@@ -8,7 +11,9 @@ export function Footer() {
         <p className="footer__meta">
           <a href="tel:+17329983988">(732) 998-3988</a>
           <span aria-hidden="true"> · </span>
-          <a href="mailto:jaydenchen0416@gmail.com">jaydenchen0416@gmail.com</a>
+          <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">
+            IG — {INSTAGRAM}
+          </a>
         </p>
       </div>
     </footer>
