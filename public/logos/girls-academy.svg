@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" role="img" aria-label="Girls Academy">
+  <rect width="280" height="80" rx="4" fill="#3155A4"/>
+  <rect x="2" y="2" width="276" height="76" rx="3" fill="none" stroke="#ED1B24" stroke-width="1.5"/>
+  <text x="140" y="34" text-anchor="middle" font-family="Arial Black, Helvetica, sans-serif" font-size="18" font-weight="900" letter-spacing="4" fill="#FFFFFF">GIRLS ACADEMY</text>
+  <line x1="70" y1="44" x2="210" y2="44" stroke="#ED1B24" stroke-width="2"/>
+  <text x="140" y="62" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="3" fill="#FFFFFF">GA</text>
+</svg>

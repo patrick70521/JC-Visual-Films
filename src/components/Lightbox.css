@@ -1,0 +1,56 @@
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  animation: fade-in 0.2s ease both;
+}
+
+.lightbox__backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: rgba(5, 6, 5, 0.92);
+  cursor: pointer;
+}
+
+.lightbox__frame {
+  position: relative;
+  z-index: 1;
+  max-width: min(92vw, 520px);
+  width: 100%;
+  display: grid;
+  gap: 0.85rem;
+  animation: rise-in 0.3s ease both;
+}
+
+.lightbox__image {
+  width: 100%;
+  max-height: 78svh;
+  object-fit: contain;
+  background: #000;
+}
+
+.lightbox__controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.lightbox__controls button {
+  flex: 1;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font-display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.65rem 0.5rem;
+  cursor: pointer;
+}
+
+.lightbox__controls button:hover {
+  border-color: var(--text);
+}

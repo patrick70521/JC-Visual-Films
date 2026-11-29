@@ -1,0 +1,106 @@
+.booking {
+  background:
+    radial-gradient(ellipse 60% 50% at 90% 10%, rgba(212, 168, 75, 0.08), transparent 50%),
+    var(--bg);
+}
+
+.booking__layout {
+  display: grid;
+  gap: 2.5rem;
+}
+
+@media (min-width: 900px) {
+  .booking__layout {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 3.5rem;
+    align-items: start;
+  }
+}
+
+.booking__direct {
+  margin-top: 1.75rem;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.booking__direct a {
+  font-family: var(--font-display);
+  letter-spacing: 0.08em;
+  font-size: 1.35rem;
+  text-decoration: none;
+  color: var(--text);
+  border-bottom: 1px solid transparent;
+  width: fit-content;
+}
+
+.booking__direct a:hover {
+  border-bottom-color: var(--light);
+  color: var(--light);
+}
+
+.booking__form {
+  display: grid;
+  gap: 0.95rem;
+}
+
+.booking__form label {
+  display: grid;
+  gap: 0.35rem;
+  font-family: var(--font-display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.booking__form input,
+.booking__form select,
+.booking__form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--bg-elevated);
+  color: var(--text);
+  padding: 0.75rem 0.85rem;
+  border-radius: 0;
+  font-family: var(--font-body);
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 1rem;
+}
+
+.booking__form input:focus,
+.booking__form select:focus,
+.booking__form textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.booking__notes {
+  grid-column: 1 / -1;
+}
+
+.booking__error {
+  margin: 0;
+  color: var(--danger);
+  font-family: var(--font-body);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.booking__submit {
+  margin-top: 0.35rem;
+  border: 0;
+  background: var(--accent);
+  color: #f4f7f5;
+  font-family: var(--font-display);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 1.05rem;
+  padding: 0.9rem 1.25rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.booking__submit:hover {
+  background: var(--accent-soft);
+}

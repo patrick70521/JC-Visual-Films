@@ -1,0 +1,54 @@
+.coverage {
+  background:
+    linear-gradient(180deg, transparent, rgba(18, 22, 20, 0.9)),
+    var(--bg-elevated);
+  border-block: 1px solid var(--line);
+}
+
+.coverage__levels {
+  list-style: none;
+  margin: 2.75rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1.75rem;
+}
+
+@media (min-width: 800px) {
+  .coverage__levels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 2.5rem;
+  }
+}
+
+.coverage__levels h3 {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  letter-spacing: 0.08em;
+  font-weight: 400;
+}
+
+.coverage__levels p {
+  margin: 0;
+  color: var(--text-muted);
+  max-width: 28rem;
+}
+
+.coverage__logos {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+@media (min-width: 720px) {
+  .coverage__logos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.coverage__logos img {
+  width: 100%;
+  height: auto;
+  opacity: 0.95;
+}
