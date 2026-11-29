@@ -1,10 +1,11 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { PHOTOS, shufflePhotos } from '../data/photos'
 import { Lightbox } from './Lightbox'
 import './Portfolio.css'
 
 export function Portfolio() {
-  const [photos] = useState(() => shufflePhotos(PHOTOS))
+  const photos = useMemo(() => shufflePhotos(PHOTOS), [])
+  const [shuffleKey] = useState(() => `${Date.now()}-${Math.random().toString(36).slice(2)}`)
   const [activeIndex, setActiveIndex] = useState<number | null>(null)
   const activePhoto = activeIndex === null ? null : photos[activeIndex]
 
@@ -17,10 +18,10 @@ export function Portfolio() {
           Night games under the lights — pressure, breath, and the moments between plays.
         </p>
 
-        <div className="portfolio__grid">
+        <div className="portfolio__grid" key={shuffleKey}>
           {photos.map((photo, index) => (
             <button
-              key={photo.id}
+              key={`${shuffleKey}-${photo.id}`}
               type="button"
               className="portfolio__item"
               onClick={() => setActiveIndex(index)}
