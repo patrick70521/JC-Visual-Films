@@ -11,6 +11,6 @@ export const PHOTOS: Photo[] = Array.from({ length: 26 }, (_, i) => {
   return {
     id: `photo-${n}`,
     src: `/photos/photo-${n}.jpg`,
-    alt: `Night soccer photography by JC Visual Films — frame ${n}`,
+    alt: `Soccer photography by JC Visual Films — frame ${n}`,
   }
 })
