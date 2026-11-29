@@ -1,11 +1,12 @@
 import { useState } from 'react'
-import { PHOTOS } from '../data/photos'
+import { PHOTOS, shufflePhotos } from '../data/photos'
 import { Lightbox } from './Lightbox'
 import './Portfolio.css'
 
 export function Portfolio() {
+  const [photos] = useState(() => shufflePhotos(PHOTOS))
   const [activeIndex, setActiveIndex] = useState<number | null>(null)
-  const activePhoto = activeIndex === null ? null : PHOTOS[activeIndex]
+  const activePhoto = activeIndex === null ? null : photos[activeIndex]
 
   return (
     <section className="section portfolio" id="work">
@@ -17,7 +18,7 @@ export function Portfolio() {
         </p>
 
         <div className="portfolio__grid">
-          {PHOTOS.map((photo, index) => (
+          {photos.map((photo, index) => (
             <button
               key={photo.id}
               type="button"
@@ -36,9 +37,9 @@ export function Portfolio() {
           photo={activePhoto}
           onClose={() => setActiveIndex(null)}
           onPrev={() =>
-            setActiveIndex((i) => (i === null ? 0 : (i - 1 + PHOTOS.length) % PHOTOS.length))
+            setActiveIndex((i) => (i === null ? 0 : (i - 1 + photos.length) % photos.length))
           }
-          onNext={() => setActiveIndex((i) => (i === null ? 0 : (i + 1) % PHOTOS.length))}
+          onNext={() => setActiveIndex((i) => (i === null ? 0 : (i + 1) % photos.length))}
         />
       )}
     </section>
