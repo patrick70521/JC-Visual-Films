@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { PHOTOS, shufflePhotos } from '../data/photos'
+import { PHOTOS, shufflePhotos, stepDifferentGame } from '../data/photos'
 import { Lightbox } from './Lightbox'
 import './Portfolio.css'
 
@@ -15,7 +15,7 @@ export function Portfolio() {
         <p className="section-label">Portfolio</p>
         <h2 className="section-title">Sideline frames</h2>
         <p className="section-lede">
-          Night games under the lights — pressure, breath, and the moments between plays.
+          Different nights, different kits — each frame from the sideline.
         </p>
 
         <div className="portfolio__grid" key={shuffleKey}>
@@ -38,9 +38,11 @@ export function Portfolio() {
           photo={activePhoto}
           onClose={() => setActiveIndex(null)}
           onPrev={() =>
-            setActiveIndex((i) => (i === null ? 0 : (i - 1 + photos.length) % photos.length))
+            setActiveIndex((i) => (i === null ? 0 : stepDifferentGame(photos, i, -1)))
           }
-          onNext={() => setActiveIndex((i) => (i === null ? 0 : (i + 1) % photos.length))}
+          onNext={() =>
+            setActiveIndex((i) => (i === null ? 0 : stepDifferentGame(photos, i, 1)))
+          }
         />
       )}
     </section>
