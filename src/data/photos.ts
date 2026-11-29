@@ -6,16 +6,39 @@ export type Photo = {
 
 export const HERO_PHOTO = '/photos/photo-22.jpg'
 
-export const PHOTO_COUNT = 28
+/** Remaining portfolio frames (gaps from removed duplicates / user cuts) */
+const PHOTO_IDS = [
+  '02',
+  '03',
+  '04',
+  '05',
+  '06',
+  '07',
+  '08',
+  '09',
+  '12',
+  '13',
+  '14',
+  '15',
+  '16',
+  '17',
+  '18',
+  '19',
+  '21',
+  '22',
+  '23',
+  '24',
+  '25',
+  '26',
+  '27',
+  '28',
+] as const
 
-export const PHOTOS: Photo[] = Array.from({ length: PHOTO_COUNT }, (_, i) => {
-  const n = String(i + 1).padStart(2, '0')
-  return {
-    id: `photo-${n}`,
-    src: `/photos/photo-${n}.jpg`,
-    alt: `Soccer photography by JC Visual Films — frame ${n}`,
-  }
-})
+export const PHOTOS: Photo[] = PHOTO_IDS.map((n) => ({
+  id: `photo-${n}`,
+  src: `/photos/photo-${n}.jpg`,
+  alt: `Soccer photography by JC Visual Films — frame ${n}`,
+}))
 
 function randomIndex(maxExclusive: number): number {
   if (maxExclusive <= 0) return 0
